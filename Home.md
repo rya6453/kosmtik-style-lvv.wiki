@@ -1,7 +1,7 @@
-Bienvenue sur ce wiki.
+### Bienvenue sur ce wiki.
 
-Ce dépôt contient les styles pour effectuer le rendu d'une carte des emménagements cyclables.
-Vous pouvez voir le resultat ici : [Carte de la ville a velo](http://carte.lavilleavelo.org/)
+Ce dépôt contient les styles pour effectuer le rendu d'une carte des amménagements cyclables.
+Vous pouvez voir le résultat ici : [Carte de la ville a velo](http://carte.lavilleavelo.org/)
 
 
  
